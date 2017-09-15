@@ -11,6 +11,7 @@ Open Windows Explorer and select one FBX. Drag and drop on **fbx2nw-dragdrop.cmd
 
 In order for a FBX to be correctly processed by **fbx2nw**, you need the following:
 
+* If there are meshes, make sure that **Tangent Space** is checked in the **Geometries** tab.
 * If there are skeletons, uncheck **Add Leaf Bones** and set **Primary Bone Axis** to **Z Axis** in the **Armatures** tab.
 * If there are animations, make sure that **Baked Animation** is the only checked option in the **Animation** tab.
 
