@@ -4,7 +4,7 @@ Open Windows Explorer, drag a FBX file and drop on **fbx2nw-dragdrop.cmd** (this
 
 * log.txt
 * One MDB. The name of the MDB is the name of the FBX but with extension '.MDB'. The MDB could be empty.
-* One GR2 skeleton for each FBX skeleton (_not implemented yet_).
+* One GR2 containing the skeletons if the FBX has skeletons. The name of the GR2 is the name of the FBX but with extension '.skel.gr2'.
 * One GR2 animation if the FBX has an animation. The name of the GR2 is the name of the FBX but with extension '.anim.gr2'.
 
 # Exporting a FBX from Blender
