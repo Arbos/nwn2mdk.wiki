@@ -14,7 +14,7 @@ In this tutorial we are going to take the banner of Tyr, which is a not animated
 
 [[img/blender_import_fbx.png]]
 
-3. For importing a NWN2 model, the default import options should be fine.
+3. For importing NWN2 models, the default import options should be fine.
 4. Navigate to the directory where **PLC_MC_TyrBanner.fbx** is located and double-click it.
 
 # Step 3: Make an armature
@@ -31,7 +31,7 @@ The animation of a placeable is driven by a skeleton. The animation of this skel
 
    [[img/blender_single_bone.png]]
 
-3. Look at the Outliner area to see how the items we just created are named:
+3. Look at the **Outliner area** to see how the items we just created are named:
 
    [[img/blender_single_bone_outliner.png]]
 
