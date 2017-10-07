@@ -58,7 +58,7 @@ Now animate the armature as you wish. Note that you must animate the armature po
 # Step 5: Export the skeleton to FBX
 
 1. We must export the skeleton in rest position. Right-click the armature to select it, go to the armature tab of the 
-   properties area and click **Rest position**.
+   properties area and click **Rest Position**.
 
    [[img/blender_banner_rest_position.png]]
 
@@ -84,8 +84,8 @@ Now animate the armature as you wish. Note that you must animate the armature po
 
 # Step 7: Export the animation to FBX
 
-1. Before exporting the animation, we must turn back the armature to **Pose position**, otherwise the animation isn't 
-   exported. Right-click the armature to select it, go to the armature tab and click **Pose position**.
+1. Before exporting the animation, we must turn back the armature to pose position, otherwise the animation isn't 
+   exported. Right-click the armature to select it, go to the armature tab and click **Pose Position**.
 
    [[img/blender_banner_pose_position.png]]
 
