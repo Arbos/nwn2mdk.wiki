@@ -31,7 +31,7 @@ The animation of a placeable is driven by a skeleton. The animation of this skel
 
    [[img/blender_single_bone.png]]
 
-3. Look at the **Outliner area** to see how the items we just created are named:
+3. Look at the **Outliner** area to see how the items we just created are named:
 
    [[img/blender_single_bone_outliner.png]]
 
