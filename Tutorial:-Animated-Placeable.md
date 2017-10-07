@@ -19,7 +19,7 @@ In this tutorial we are going to take the banner of Tyr, which is a placeable in
 
 # Step 3: Make an armature
 
-The animation of a placeable is driven by a skeleton. The animation of this skeleton will animate the model. In fact we don't need to modify the MDB at all. 
+The animation of a NWN2 model is driven by a skeleton. The animation of this skeleton will animate the model. In fact we don't need to modify the MDB at all. 
 
 1. Move the mouse cursor to the 3D view.
 2. Press **SHIFT+A** and go to **Armature** > **Single Bone**.
