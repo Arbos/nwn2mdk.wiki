@@ -53,7 +53,7 @@ The animation of a NWN2 model is driven by a skeleton. The animation of this ske
 
 # Step 4: Animate the armature
 
-Now animate the armature as you wish. Note that you must animate the armature pose and not the object, that is, you must animate the armature in **Pose mode**, inserting keyframes for the bone.
+Now animate the armature as you wish. Note that you must animate the armature pose and not the object, that is, you must animate the armature in **Pose Mode**, inserting keyframes for the bone.
 
 # Step 5: Export the armature to FBX
 
