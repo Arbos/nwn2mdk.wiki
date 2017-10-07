@@ -107,7 +107,7 @@ Now animate the armature as you wish. Note that you must animate the armature po
 
 # Step 9: Edit placeables.2da
 
-We have generated all the files we need, **PLC_MC_TyrBanner.gr2** and **PLC_MC_TyrBanner_idle.gr2**, but now we must link the placeable with the skeleton. For that, you must edit the file placeables.2da and modify the line of the placeable as follows:
+We have generated all the files we need, **PLC_MC_TyrBanner.gr2** and **PLC_MC_TyrBanner_idle.gr2**, but now we must link the placeable with the skeleton. For that, you must edit the file **placeables.2da** and modify the line of the placeable as follows:
 
 1. Column **PlaceableModelType**: set to 2.
 2. Column **NWN2_Skeleton**: set to **PLC_MC_TyrBanner**.
