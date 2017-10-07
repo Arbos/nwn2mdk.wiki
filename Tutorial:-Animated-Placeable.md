@@ -55,9 +55,9 @@ The animation of a NWN2 model is driven by a skeleton. The animation of this ske
 
 Now animate the armature as you wish. Note that you must animate the armature pose and not the object, that is, you must animate the armature in **Pose mode**, inserting keyframes for the bone.
 
-# Step 5: Export the skeleton to FBX
+# Step 5: Export the armature to FBX
 
-1. We must export the skeleton in rest position. Right-click the armature to select it, go to the armature tab of the 
+1. We must export the armature in rest position. Right-click the armature to select it, go to the armature tab of the 
    properties area and click **Rest Position**.
 
    [[img/blender_banner_rest_position.png]]
@@ -77,7 +77,7 @@ Now animate the armature as you wish. Note that you must animate the armature po
 5. Navigate to the directory where you want to export, double-click the file you want to overwrite or type a file name and 
    click **Export FBX**. In this tutorial, we use the file **tutorial.fbx**.
 
-# Step 6: Convert the skeleton to GR2
+# Step 6: Convert the armature to GR2
 
 1. Drag and drop **tutorial.fbx** onto **fbx2nw-dragdrop.cmd**. This should generate **tutorial.skel.gr2**.
 2. Rename **tutorial.skel.gr2** to **PLC_MC_TyrBanner.gr2**.
