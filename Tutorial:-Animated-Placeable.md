@@ -57,7 +57,7 @@ Now animate the armature as you wish. Note that you must animate the armature po
 
 # Step 5: Export the skeleton to FBX
 
-1. We must export the skeleton in rest position. Right-click the armature to select it, go to the armature tab of the 
+1. We **MUST** export the skeleton in rest position. Right-click the armature to select it, go to the armature tab of the 
    properties area and click **Rest position**.
 
    [[img/blender_banner_rest_position.png]]
@@ -101,9 +101,8 @@ Now animate the armature as you wish. Note that you must animate the armature po
 
 1. Drag and drop **tutorial.fbx** onto **fbx2nw-dragdrop.cmd**. This should generate **tutorial.skel.gr2** and 
    **tutorial.anim.gr2**. 
-2. Ignore the generated skeleton: Blender exports the animation to FBX along the skeleton because a FBX can't contain 
-   an animation alone, it must contain the object which is animated. However, the skeleton will not be in rest 
-   position, so we must use the skeleton generated in step 6.
+2. Ignore the generated skeleton: a skeleton was generated because the FBX contains it, however, the skeleton will not be 
+   in rest position, so we must use the skeleton generated in step 6.
 3. Rename **tutorial.anim.gr2** to **PLC_MC_TyrBanner_idle.gr2**.
 
 # Step 9: Edit placeables.2da
