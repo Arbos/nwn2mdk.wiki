@@ -1,4 +1,4 @@
-In this tutorial we are going to take the banner of Tyr, which is a not animated placeable included in NWN2, and make it animated using MDK and Blender.
+In this tutorial we are going to take the banner of Tyr, which is a placeable included in NWN2, and make it animated using MDK and Blender.
 
 **Note**: Similar instructions should be applicable to another computer graphics program like 3D Max or Maya. The key about MDK is that it works with FBX, so it allows interoperability with any application that supports FBX.
 
