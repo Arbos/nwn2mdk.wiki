@@ -57,7 +57,7 @@ Now animate the armature as you wish. Note that you must animate the armature po
 
 # Step 5: Export the skeleton to FBX
 
-1. We **MUST** export the skeleton in rest position. Right-click the armature to select it, go to the armature tab of the 
+1. We must export the skeleton in rest position. Right-click the armature to select it, go to the armature tab of the 
    properties area and click **Rest position**.
 
    [[img/blender_banner_rest_position.png]]
