@@ -4,7 +4,7 @@ In this tutorial we are going to take the banner of Tyr, which is a placeable in
 
 # Step 1: Convert the MDB to FBX
 
-1. Extract **PLC_MC_TyrBanner.MDB** from **Data\NWN2_Models.zip** located at the NWN2 install directory.
+1. Extract **PLC_MC_TyrBanner.MDB** from **Data\NWN2_Models.zip** located in the NWN2 install directory.
 2. Drag and drop the MDB onto **nw2fbx-dragdrop.cmd**. This should give **PLC_MC_TyrBanner.fbx** and automatically extract the textures used by the models (**PLC_MC_TyrBanner.dds** and **PLC_MC_TyrBanner_N.dds**).
 
 # Step 2: Import the FBX into Blender
@@ -19,6 +19,8 @@ In this tutorial we are going to take the banner of Tyr, which is a placeable in
 
 # Step 3: Make animation pivot
 
+MDK expects animations to be in local space (relative to a parent object) to avoid problems with global transforms that may occur when importing/exporting FBX. In order to do that, we must animated the model relative to a parent object which the MDK calls the **animation pivot**.
+
 1. Move the mouse cursor to the 3D view.
 2. Press **SHIFT+A** and go to **Empty** > **Plain Axes**.
 
@@ -28,7 +30,7 @@ In this tutorial we are going to take the banner of Tyr, which is a placeable in
 
    [[img/blender_banner_empty_outliner.png]]
 
-   We must name the empty object as the model we want to animate and add ".PIVOT" to the end.
+   We must name the empty object as the model we want to animate and append ".PIVOT" to the end.
 
    [[img/blender_banner_pivot_outliner.png]]
 
@@ -39,7 +41,7 @@ In this tutorial we are going to take the banner of Tyr, which is a placeable in
 
 # Step 4: Animate the model
 
-Now animate the armature model (not the pivot!) as you wish.
+Now animate the model (not the pivot!) as you wish.
 
 # Step 5: Export to FBX
 
@@ -64,7 +66,7 @@ Now animate the armature model (not the pivot!) as you wish.
 
 # Step 7: Edit placeables.2da
 
-We have generated all the files we need, **PLC_MC_TyrBanner.gr2** and **PLC_MC_TyrBanner_idle.gr2**, but now we must link the placeable with the skeleton. For that, you must edit the file **placeables.2da** and modify the line of the placeable as follows:
+We have generated all the files we need, **PLC_MC_TyrBanner.gr2** and **PLC_MC_TyrBanner_idle.gr2**, but now we must link the placeable to the skeleton. To do that, you must edit the file **placeables.2da** and modify the line of the placeable as follows:
 
 1. Column **PlaceableModelType**: set to 2.
 2. Column **NWN2_Skeleton**: set to **PLC_MC_TyrBanner**.
