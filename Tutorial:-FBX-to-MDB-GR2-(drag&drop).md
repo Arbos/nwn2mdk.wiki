@@ -16,3 +16,17 @@ In order for a FBX to be correctly processed by **fbx2nw**, you need the followi
 * If there are skeletons, uncheck **Add Leaf Bones** in the **Armatures** tab.
 * If there are animations, make sure that **Baked Animation** is the only checked option in the **Animation** tab.
 
+# Constraints
+
+The NWN2 engine imposes some constraints to the art content. Following there is a not exhaustive list of this constraints.
+
+## Meshes
+
+- All faces must be triangles.
+
+## Skeletons
+
+- Skeletons can have no more that 54 bones. Facial bones (those that start with "f_") don't count.
+- Skeletons can have no more that one root bone.
+- The skeleton name must be equal to the root bone name.
+
