@@ -22,11 +22,16 @@ The NWN2 engine imposes some constraints to the art content. Following there is 
 
 ## Meshes
 
+- Object names can have no more than 32 characters.
+- Object names must be unique.
 - All faces must be triangles.
 
 ## Skeletons
 
-- Skeletons can have no more that 54 bones. Facial bones (those that start with "f_") don't count.
-- Skeletons can have no more that one root bone.
+- Skeleton names can have no more than 32 characters.
+- Skeleton names must be unique.
 - The skeleton name must be equal to the root bone name.
+- Skeletons can have no more that one root bone.
+- Skeletons can have no more that 54 bones. Facial bones (those that start with "f_") and attachment points (those that 
+  start with "ap_") don't count.
 
