@@ -76,6 +76,5 @@ We have generated all the files we need, **PLC_MC_TyrBanner.gr2** and **PLC_MC_T
 Video showing final result: [[https://youtu.be/tB5HyjDmG0A]]
 
 This tutorial explains the simplest case for animating a placeable. Future tutorials may explain:
-- Animate the collision mesh along the model.
-- Animate attached models.
+- Animated multipart placeables.
 - Animated placeable with several states: idle, open, ...
