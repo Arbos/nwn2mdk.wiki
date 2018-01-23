@@ -3,7 +3,7 @@
 Open Windows Explorer, drag a FBX file and drop on **fbx2nw-dragdrop.cmd** (this file is located at the MDK directory). The outputs are:
 
 * log.txt
-* One MDB. The name of the MDB is the name of the FBX but with extension '.MDB'.
+* One MDB if the FBX contains model parts. The name of the MDB is the name of the FBX but with extension '.MDB'.
 * One GR2 containing the skeletons if the FBX has skeletons. The name of the GR2 is the name of the FBX but with extension '.skel.gr2'.
 * One GR2 animation if the FBX has an animation. The name of the GR2 is the name of the FBX but with extension '.anim.gr2'.
 
