@@ -23,12 +23,23 @@ A placeable can have many animations. Each animation is stored in a file named s
 - *placeable_name*_**DR_OPEN1**.GR2: Used for the opening door animation (direction 1, e.g. push).
 - *placeable_name*_**DR_OPEN2**.GR2: Used for the opening door animation (direction 2, e.g. pull).
 
-For an animated placeable, only the **IDLE** animation is required.
+For an animated placeable, only the **_IDLE** animation is required.
 
 For the placeable **Chest (01 Medium)**, we find in **Data\lod-merge.zip** two animations:
 
 - PLC_ML_CHESTM01_IDLE.GR2
 - PLC_ML_CHESTM01_PLC_OPENIDLE.GR2
+
+# Animation Blending
+
+As you could see before, the placeable **Chest (01 Medium)** only has two animations:
+
+- **PLC_ML_CHESTM01_IDLE.GR2**: Idle animation for the closed state.
+- **PLC_ML_CHESTM01_PLC_OPENIDLE.GR2**: Idle animation for the open state.
+
+However, if you click the chest in game to open or close it, you will see opening and closing animations. Why is that? That is because the transition from one animation to another animation is not instant. Instead, the NWN2 engine transitions gradually, blending the two animations. This way, if you want to animate a placeable, you can save from making some animations as long as the blending produces the result you want.
+
+Note: For the animation blending to work, the **_IDLE** animation must have only one frame.
 
 # Converting animated multipart placeable from NWN2 to FBX
 
