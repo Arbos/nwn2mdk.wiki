@@ -5,7 +5,7 @@ In NWN2, a placeable can be made of several parts. One part must be the **main p
 - **Main part**: PLC_ML_CHESTM01.MDB
 - **Attached part**: PLC_ML_CHESTM01_01.MDB
 
-This files are stored in **Data\NWN2_Models.zip**, located at the NWN2 installation directory.
+These files are stored in **Data\NWN2_Models.zip**, located at the NWN2 installation directory.
 
 # Why we need multipart placeables?
 
