@@ -16,6 +16,13 @@ In order for a FBX to be correctly processed by **fbx2nw**, you need the followi
 * If there are skeletons, uncheck **Add Leaf Bones** in the **Armatures** tab.
 * If there are animations, make sure that **Baked Animation** is the only checked option in the **Animation** tab.
 
+# Exporting a FBX from 3ds Max 2018
+
+This is an example of export options that seem to work:
+
+[[img/3ds_export_fbx1.png]]
+[[img/3ds_export_fbx2.png]]
+
 # Constraints
 
 The NWN2 engine imposes some constraints to the art content. Following there is a not exhaustive list of this constraints.
