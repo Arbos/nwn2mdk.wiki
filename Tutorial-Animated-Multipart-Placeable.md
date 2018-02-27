@@ -13,7 +13,7 @@ We need multipart placeables in order to apply a different animation curve to ea
 
 # Placeable Animations
 
-A placeable can have many animations. Each animation is stored in a file named same as the placeable followed by an underscore, the name of the animation and the extension ".GR2". There is a set of standard placeable animations that are used by NWN2:
+A placeable can have many animations. Each animation is stored in a file named same as the placeable followed by an underscore, the name of the animation and the extension GR2. There is a set of standard placeable animations that are used by NWN2:
 
 - *placeable_name*_**IDLE**.GR2: Default animation. Used also for the closed state.
 - *placeable_name*_**PLC_OPENIDLE**.GR2: Used for the open state.
@@ -55,8 +55,38 @@ We are going to analyze the generated FBX. This is a screenshot of Blender with 
 
 - The main part, **PLC_MC_WVANE01**, is child of the empty object **PLC_MC_WVANE01.PIVOT**. This is as explained in the animated placeable tutorial.
 - The attached part **PLC_MC_WVANE01_01** is child of the main part.
-- If you play the animation, you will see that each part has a different animation. The main part, which is the base part, remains still while the attached part rotates erratically as a consequence of the wind.
+- If you play the animation, you will see that each part has a different animation. The main part, which is the base part, remains still, while the attached part rotates erratically as a consequence of the wind.
 
 # Converting animated multipart placeable from FBX to NWN2
 
-**TO BE DONE**
+First, you should read the tutorial about animating a placeable, which explains the fundamentals. This section isn't going to be as detailed as that tutorial because I'm going to assume you know the fundamentals.
+
+## Step 1: Create the models and animations
+
+1. Using your DCC of choice (Blender, 3ds Max, Maya, ...) create the models and animations. You must create the main part, the attached parts and the other objects as needed (collision mesh, walk mesh and so on).
+2. The attached parts must be named same as the main part followed by an underscore and a two digit number that starts with **01** for the first attached part.
+3. You must create the animation pivot as explained in the tutorial about animation a placeable. You must name the animation pivot as the main part and append ".PIVOT" to the end. See the weather vane screenshot for an example.
+4. The main part must be child of the animation pivot and the attached parts must be children of the main part. See the weather vane screenshot for an example.
+
+**Note**: Don't animate the animation pivot, only the placeable parts.
+
+## Step 2: Generate a MDB file for each part
+
+1. Export to FBX only the main part and convert the FBX to MDB using **fbx2nw**.
+2. Do the same for each attached part.
+
+**Note:** I'm not sure if having each part in its own MDB file is a must or not. I've inspected quite a lot of NWN2 animated placeables and all of them follow this pattern. However, I tried to animate a placeable with all the parts in the same MDB and it seemed to work, but who knows if there are situations where it fails...
+
+## Step 3: Generate the GR2 files
+
+1. Export all objects and an animation to a single FBX.
+2. Convert the FBX to NWN2 using **fbx2nw**. This sould generate a MDB file containing all the parts, a GR2 file containing a skeleton and another GR2 file containing the animation.
+3. Ignore the generated MDB, which contains all the parts.
+
+## Step 4: Edit placeables.2da
+
+We have generated all the files we need: a MDB for each part, a GR2 containing the skeleton and a GR2 file containing the animation. Now, you must add or edit the row of the placeable in placeables.2da the following way:
+
+1. Column **PlaceableModelType**: set to 2 to indicate it's an animated placeable.
+2. Column **NWN2_Skeleton**: the name of the GR2 file containing the skeleton without the file extension. For example: **PLC_MC_WVANE01**. 
+3. Column **AttachedModelName**: if the placeable has just one attached part, you can set the name of the attached part. In any case, you can set the name of the main part follow by an underscore and two question marks. For example: **PLC_MC_WVANE01_01** or **PLC_MC_WVANE01_??**.
