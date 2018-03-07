@@ -90,3 +90,4 @@ We have generated all the files we need: a MDB for each part, a GR2 containing t
 1. Column **PlaceableModelType**: set to 2 to indicate it's an animated placeable.
 2. Column **NWN2_Skeleton**: the name of the GR2 file containing the skeleton without the file extension. For example: **PLC_MC_WVANE01**. 
 3. Column **AttachedModelName**: if the placeable has just one attached part, you can set the name of the attached part. In any case, you can set the name of the main part follow by an underscore and two question marks. For example: **PLC_MC_WVANE01_01** or **PLC_MC_WVANE01_??**.
+4. Column **SoundAppType**: this is a reference to **placeableobjsnds.2da**, which defines a "placeable sound set" consisting of entries for sound to play on opened, closed, etc. The default row, row 0, is the row for a medium wood chest, so that is the sound set that will play if this entry is left as "****".
