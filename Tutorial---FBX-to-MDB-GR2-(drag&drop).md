@@ -1,6 +1,6 @@
 # Converting FBX to MDB/GR2
 
-Open Windows Explorer, drag a FBX file and drop on **fbx2nw-dragdrop.cmd** (this file is located at the MDK directory). The outputs are:
+Open Windows Explorer, drag a FBX file and drop on **fbx2nw.exe** (this file is located at the MDK directory). The outputs are:
 
 * log.txt
 * One MDB if the FBX contains model parts. The name of the MDB is the name of the FBX but with extension '.MDB'.
