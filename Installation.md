@@ -6,9 +6,9 @@ There are two zip files available for download [here](https://github.com/Arbos/n
 
 Requirements:
   - OS: Windows 7+
-  - Blender 2.8/2.9
+  - Blender 2.8, 2.93.7 or higher
 
-1. Download the latest release (nwn2mdk-_version_-Blender-2.8.zip).
+1. Download the latest release (nwn2mdk-_version_-blender.zip).
 2. Open Blender.
 3. Go to **Edit** -> **Preferences...**
 4. Click the **Add-ons** button to go to the add-ons section.
