@@ -6,6 +6,7 @@ There are two zip files available for download [here](https://github.com/Arbos/n
 
 Requirements:
   - OS: Windows 7+
+  - Neverwinter Nights 2
   - Blender 2.8, 2.93.7 or higher
 
 1. Download the latest release (nwn2mdk-_version_-blender.zip).
@@ -20,6 +21,7 @@ Requirements:
 
 Requirements:
   - OS: Windows 7+
+  - Neverwinter Nights 2
 
 1. Download the latest release.
 2. Decompress it where you want.
