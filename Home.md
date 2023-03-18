@@ -1,1 +1,1 @@
-Welcome to the nwn2mdk wiki!
+For documentation, visit https://arbos.github.io/nwn2 .
